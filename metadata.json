@@ -1,0 +1,6 @@
+{
+  "name": "طراح آزمون",
+  "description": "برنامه اندرویدی پیشرفته برای طراحی امتحانات تحصیلی، انتخاب سوال از بانک سوال هوشمند آفلاین، ویرایش بارم و خروجی چاپی A4 و پاسخنامه تشریحی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
